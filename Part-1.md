@@ -106,8 +106,7 @@ Official **[ANSI C](https://en.wikipedia.org/wiki/ANSI_C)** documentation for th
 |--------------|-----------|
 | Prototype    | `char	*ft_strdup(const char *s)` |
 | Description  | The  strdup() function returns a pointer to a new string which is a duplicate of the string s.  Memory for the new string is obtained with malloc(3), and can be freed with free(3). |
-| Return value | On  success, the strdup() function returns a pointer to the duplicated string.  It returns NULL if insufficient memory was available, with errno set to indicate the cause of the error.
- |
+| Return value | On  success, the strdup() function returns a pointer to the duplicated string.  It returns NULL if insufficient memory was available, with errno set to indicate the cause of the error. |
 
 ### **ft_strcpy**
 
