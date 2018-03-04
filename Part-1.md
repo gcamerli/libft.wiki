@@ -137,8 +137,7 @@ Official **[ANSI C](https://en.wikipedia.org/wiki/ANSI_C)** documentation for th
 | Name         | ft_strncat |
 |--------------|-----------|
 | Prototype    | `char	*ft_strncat(char *s1, const char *s2, size_t n)` |
-| Description  | The strncat() function is similar, except that it will use at most n bytes from src; and
-src does not need to be null-terminated if it contains n or more bytes. As with strcat(), the resulting string in dst is always null-terminated. If  src  contains  n  or  more bytes, strncat() writes n+1 bytes to dst (n from src plus the terminating null byte).  Therefore, the size of dst must be at least strlen(dst)+n+1. |
+| Description  | The strncat() function is similar, except that it will use at most n bytes from src; and src does not need to be null-terminated if it contains n or more bytes. As with strcat(), the resulting string in dst is always null-terminated. If  src  contains  n  or  more bytes, strncat() writes n+1 bytes to dst (n from src plus the terminating null byte).  Therefore, the size of dst must be at least strlen(dst)+n+1. |
 | Return value | The strcat() and strncat() functions return a pointer to the resulting string dst. |
 
 ### **ft_strlcat**
